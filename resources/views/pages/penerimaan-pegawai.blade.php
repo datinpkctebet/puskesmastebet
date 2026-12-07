@@ -32,7 +32,7 @@
             </div>
             <div class="d-flex flex-column align-items-start">
               <h5>Link Formulir Rekrutmen:</h5>
-              <a href="https://docs.google.com/forms/d/e/1FAIpQLScpEsrPt9xqjDDBK6LS6oYhhXKZz7e2fZm8I9PHsj1PFstaKw/viewform" class="cta-btn align-self-start mb-3" target="_blank" rel="noopener">Lihat Formulir</a>
+              <a href="https://bit.ly/PendaftaranPenerimaanPegawaiPJLPPKMTebetTahun2027" class="cta-btn align-self-start mb-3" target="_blank" rel="noopener">Lihat Formulir</a>
             </div>
             <div class="d-flex flex-column align-items-start">
               <h5>Link Contoh Surat Pernyataan:</h5>
